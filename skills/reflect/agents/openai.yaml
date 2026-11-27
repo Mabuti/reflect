@@ -1,0 +1,13 @@
+# Codex-specific metadata for the reflect skill.
+# Ignored by Claude Code and other agents; only Codex reads this file.
+# Docs: https://developers.openai.com/codex/skills
+
+interface:
+  display_name: "Reflect"
+  short_description: "End a session by filing what future sessions need into this project's knowledge store — deduped, capped, linted, index regenerated, gate run. Auto-commits and safely pushes what it filed, scoped to the store, unless --no-auto-commit or --no-push is given."
+  default_prompt: "Use the reflect skill to reflect on this session and file what future sessions need into this project's knowledge store."
+
+policy:
+  # This skill writes, commits, and may push; require an explicit `$reflect`
+  # invocation.
+  allow_implicit_invocation: false

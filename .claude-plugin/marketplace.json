@@ -1,0 +1,21 @@
+{
+  "name": "reflect",
+  "owner": {
+    "name": "Tim Daley"
+  },
+  "metadata": {
+    "description": "A portable session-reflection skill for bounded project knowledge stores.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "reflect",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "End a session by filing concise, validated knowledge for the next session.",
+      "author": {
+        "name": "Tim Daley"
+      }
+    }
+  ]
+}

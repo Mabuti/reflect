@@ -1,0 +1,4 @@
+*.zip
+*.partial
+__pycache__/
+*.py[cod]
