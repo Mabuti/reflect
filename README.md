@@ -41,15 +41,15 @@ next session reads the index and starts where this one stopped.
 
 ```mermaid
 flowchart LR
-    A[Session ends] --> B[Detect store layout]
-    B -->|older layout| M[Offer one-confirm migration]
+    A["Session ends"] --> B["Detect store layout"]
+    B -->|"older layout"| M["Offer one-confirm migration"]
     M --> C
-    B -->|canonical| C[Distil a bounded digest]
-    C --> D[File deduplicated entries + handoff]
-    D --> E[Regenerate indexes]
-    E --> F{Gate: lint + index check}
-    F -->|pass| G[Commit this run's files]
-    F -->|fail| H[Report the failure verbatim]
+    B -->|"canonical"| C["Distil a bounded digest"]
+    C --> D["File deduplicated entries and handoff"]
+    D --> E["Regenerate indexes"]
+    E --> F{"Gate: lint and index check"}
+    F -->|"pass"| G["Commit the files this run changed"]
+    F -->|"fail"| H["Report the failure verbatim"]
 ```
 
 1. **Detect** the current knowledge-store layout and print the evidence for the decision.
