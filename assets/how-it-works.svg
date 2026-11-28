@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 330" width="1500" height="330" role="img" aria-labelledby="t">
+  <title id="t">How reflect works: detect, migrate if needed, distil, file, index, gate, then commit or report</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14123a"/>
+      <stop offset="1" stop-color="#2e2675"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a5b4fc"/>
+    </marker>
+  </defs>
+  <rect width="1500" height="330" rx="28" fill="url(#bg)"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" text-anchor="middle">
+    <g stroke="#a5b4fc" stroke-width="2.5" fill="none" marker-end="url(#arr)">
+      <path d="M200 205 H232"/>
+      <path d="M402 205 H462"/>
+      <path d="M317 173 V112 Q317 92 337 92 H372"/>
+      <path d="M552 92 H597 Q617 92 617 112 V165"/>
+      <path d="M702 205 H734"/>
+      <path d="M904 205 H936"/>
+      <path d="M1106 205 H1140"/>
+      <path d="M1290 190 Q1306 120 1322 120"/>
+      <path d="M1290 220 Q1306 280 1322 280"/>
+    </g>
+    <g fill="#c7d2fe" font-size="15">
+      <text x="282" y="125" text-anchor="end">older layout</text>
+      <text x="1300" y="150" text-anchor="end">pass</text>
+      <text x="1300" y="268" text-anchor="end">fail</text>
+    </g>
+    <g>
+      <rect x="30" y="173" width="170" height="64" rx="14" fill="#fde68a"/>
+      <text x="115" y="211" fill="#1e1b4b" font-weight="600">Session ends</text>
+
+      <rect x="232" y="173" width="170" height="64" rx="14" fill="#c7d2fe"/>
+      <text x="317" y="200" fill="#1e1b4b">Detect store</text>
+      <text x="317" y="223" fill="#1e1b4b">layout</text>
+
+      <rect x="372" y="60" width="180" height="64" rx="14" fill="none" stroke="#c7d2fe" stroke-width="2" stroke-dasharray="6 5"/>
+      <text x="462" y="87" fill="#e0e7ff">One-confirm</text>
+      <text x="462" y="110" fill="#e0e7ff">migration</text>
+
+      <rect x="462" y="173" width="240" height="64" rx="14" fill="#a5b4fc"/>
+      <text x="582" y="211" fill="#1e1b4b">Distil a bounded digest</text>
+
+      <rect x="734" y="173" width="170" height="64" rx="14" fill="#a5b4fc"/>
+      <text x="819" y="200" fill="#1e1b4b">File entries</text>
+      <text x="819" y="223" fill="#1e1b4b">and handoff</text>
+
+      <rect x="936" y="173" width="170" height="64" rx="14" fill="#a5b4fc"/>
+      <text x="1021" y="200" fill="#1e1b4b">Regenerate</text>
+      <text x="1021" y="223" fill="#1e1b4b">indexes</text>
+
+      <path d="M1215 160 L1290 205 L1215 250 L1140 205 Z" fill="#818cf8"/>
+      <text x="1215" y="201" fill="#ffffff" font-weight="600">Gate</text>
+      <text x="1215" y="221" fill="#ffffff" font-size="13">lint + index</text>
+
+      <rect x="1322" y="88" width="150" height="64" rx="14" fill="#86efac"/>
+      <text x="1397" y="115" fill="#052e16">Commit this</text>
+      <text x="1397" y="138" fill="#052e16">run's files</text>
+
+      <rect x="1322" y="248" width="150" height="64" rx="14" fill="#fca5a5"/>
+      <text x="1397" y="275" fill="#450a0a">Report the</text>
+      <text x="1397" y="298" fill="#450a0a">failure</text>
+    </g>
+  </g>
+</svg>

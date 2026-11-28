@@ -39,18 +39,9 @@ next session reads the index and starts where this one stopped.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Session ends"] --> B["Detect store layout"]
-    B -->|"older layout"| M["Offer one-confirm migration"]
-    M --> C
-    B -->|"canonical"| C["Distil a bounded digest"]
-    C --> D["File deduplicated entries and handoff"]
-    D --> E["Regenerate indexes"]
-    E --> F{"Gate: lint and index check"}
-    F -->|"pass"| G["Commit the files this run changed"]
-    F -->|"fail"| H["Report the failure verbatim"]
-```
+<p align="center">
+  <img src="assets/how-it-works.png" alt="Session ends, detect store layout (older layouts get a one-confirm migration), distil a bounded digest, file entries and handoff, regenerate indexes, then the gate: pass commits this run's files, fail reports the failure" width="900">
+</p>
 
 1. **Detect** the current knowledge-store layout and print the evidence for the decision.
 2. **Migrate** to the canonical shape when needed, after one confirmation.
@@ -121,7 +112,7 @@ It reads the session, files what matters, runs the gate and reports what it did.
 commands/reflect.md   Claude Code /reflect command
 codex/prompts/        Codex prompt mirror
 skills/reflect/       SKILL.md, scripts, references and integration tests
-assets/               logo and banner (SVG source, PNG renders, ASCII)
+assets/               logo, banner and diagram (SVG source, PNG renders, ASCII)
 build.sh / build.ps1  build the plugin and desktop ZIPs (generated, gitignored)
 ```
 
