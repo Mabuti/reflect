@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t">
+  <title id="t">reflect — file what the next session needs</title>
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14123a"/>
+      <stop offset="1" stop-color="#2e2675"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <linearGradient id="wfade" x1="0" y1="232" x2="0" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="wmask" maskUnits="userSpaceOnUse" x="0" y="232" width="1280" height="120">
+      <rect x="0" y="232" width="1280" height="120" fill="url(#wfade)"/>
+    </mask>
+  </defs>
+  <rect width="1280" height="400" rx="36" fill="url(#bbg)"/>
+  <image href="logo.svg" xlink:href="logo.svg" x="72" y="56" width="288" height="288"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="420" y="214" font-size="150" font-weight="700" letter-spacing="-4" fill="url(#word)">reflect</text>
+    <g mask="url(#wmask)">
+      <text x="420" y="214" font-size="150" font-weight="700" letter-spacing="-4" fill="#c7d2fe" transform="translate(0 464) scale(1 -1)">reflect</text>
+    </g>
+    <rect x="424" y="230" width="560" height="3" rx="1.5" fill="#e0e7ff" opacity="0.6"/>
+    <text x="424" y="330" font-size="34" fill="#c7d2fe">File what the next session needs.</text>
+  </g>
+</svg>
