@@ -6,8 +6,8 @@ memory fact, or an entries-dialect frontmatter gap into a canonical entry is a j
 mechanical transform. That's this ticket. It runs AFTER `migrate <path>` (no `--yes`) has printed
 its preflight and a human has confirmed, and AFTER `migrate <path> --yes` has built the empty
 canonical structure — this ticket only WRITES ENTRIES into the `entries/` directory that already
-exists; it never touches structure, index, or handoff (those are already done or belong to the
-next `gate` run).
+exists; it never edits structure or handoff, and it touches the index only by running the tool's
+own `index` command at the end (then `gate` checks it).
 
 `subagent_type: general-purpose`, `model: sonnet`. Fill every `<...>` placeholder.
 
@@ -92,9 +92,8 @@ MUST DO:
    `gate` only checks with `index --check` (and lint) and does not regenerate. Quote `gate`'s output
    verbatim.
 
-MUST NOT: touch `knowledge/INDEX.md`, `knowledge/_index/**`, or `HANDOFF.md` directly — the
-explicit `index` run before the final `gate` owns index regeneration, and `gate` only checks with
-`index --check`. Never move,
+MUST NOT: edit `knowledge/INDEX.md`, `knowledge/_index/**`, or `HANDOFF.md` by hand — only the
+`index` command in step 4 writes the index, and `gate` only checks it with `index --check`. Never move,
 archive, or delete the pre-canonical originals yourself — they are still in place (not archived),
 and moving them is `migrate --archive`'s job, a separate later step outside this ticket's write set.
 Never fabricate an
@@ -108,7 +107,9 @@ usually NOT match — explain every gap), the `gate` output verbatim, and a shor
 declined to convert and why. A failing gate overrides DONE.
 
 WRITE SET: <WORKSPACE_PATH>/knowledge/entries/** (new files, plus in-place edits for the entries
-dialect only), <WORKSPACE_PATH>/knowledge/cases/** (new files only). Nothing else.
+dialect only), <WORKSPACE_PATH>/knowledge/cases/** (new files only), and
+<WORKSPACE_PATH>/knowledge/INDEX.md + <WORKSPACE_PATH>/knowledge/_index/** as written by the
+`index` command in step 4 only. Nothing else.
 ```
 
 ## Restated hard rails (the current environment — bind the dispatched worker too)
